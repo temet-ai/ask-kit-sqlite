@@ -10,6 +10,7 @@ instructions = "instructions.md"
 scripts = "scripts"
 bench = "bench/questions.json"
 acts = ["sqlite.exec"]
+fits = ["*.db", "*.sqlite", "*.sqlite3"]
 
 [[settings]]
 key = "WORKDIR"
