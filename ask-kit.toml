@@ -1,10 +1,10 @@
 id = "temet.sqlite"
 name = "sqlite"
-version = "0.1.0"
+version = "0.1.1"
 min_ask_kit = "0.3.0"
-says = "a SQLite database file (an app's dev database, an agent's or tool's state database, a browser database, any .db, .sqlite or .sqlite3 file): which tables and columns it has, how many rows, what a row says, which table holds a value, how big it is, whether it is healthy or corrupt, its journal mode and WAL; and acting on it (any SQL that changes it: INSERT, UPDATE, DELETE, DDL, VACUUM)"
+says = "a SQLite database file on this machine, never a database server such as PostgreSQL or MySQL (an app's dev database, an agent's or tool's state database, a browser database, any .db, .sqlite or .sqlite3 file): which tables and columns it has, how many rows, what a row says, which table holds a value, how big it is, whether it is healthy or corrupt, its journal mode and WAL; and acting on it (any SQL that changes it: INSERT, UPDATE, DELETE, DDL, VACUUM)"
 keywords = ["sqlite3?", "\\.db\\b", "\\.sqlite3?\\b", "\\.db3\\b", "tables?", "columns?", "schema", "rows?", "index(es)?", "integrity_check", "vacuum", "wal", "pragma", "sql"]
-route_hint = "data and structure inside a SQLite file on disk (tables, columns, rows, values, size, integrity) is sqlite; a PostgreSQL server reached over a connection is postgres; what a past session did with a database is sessions; the code or migrations that create and query it are code"
+route_hint = "data and structure inside a SQLite file on disk (tables, columns, rows, values, size, integrity) is sqlite; a PostgreSQL server (psql, a connection URL, a role, a container, schema.table names) is postgres or docker; a server database is never sqlite, even when no other investigator listed reads one; a database named with no SQLite file (the capture database, production) is usually a server's, not sqlite's; what a past session did with a database is sessions; the code or migrations that create and query it are code"
 cite = "the file, table.column names, the SQL that produced the number, or a rowid or primary key"
 instructions = "instructions.md"
 scripts = "scripts"
